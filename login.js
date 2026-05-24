@@ -9,3 +9,6 @@ function login(){
 // to save (git commit -m "added login")
 // to see all about repostory/author/time and change (git log)
 // to see all about repostory/author/time and change (git log --oneline)
+
+
+// to get back to old ("git checkout commit")
