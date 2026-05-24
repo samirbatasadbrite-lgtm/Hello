@@ -13,3 +13,4 @@ function login(){
 
 // to get back to old ("git checkout commit")
 
+// to see all about repostory/author/time and change (git log --oneline)
