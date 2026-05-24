@@ -7,3 +7,5 @@ function login(){
 // to see file is tracked or not (git status)
 // to create git repositry (git init)
 // to save (git commit -m "added login")
+// to see all about repostory/author/time and change (git log)
+// to see all about repostory/author/time and change (git log --oneline)
